@@ -1,0 +1,14 @@
+2026-05-23 16:02:56,764 | ERROR | __main__ | Order failed | error=BINANCE_API_KEY is required. Add it to .env or export it in your shell.
+2026-05-23 16:03:10,999 | ERROR | __main__ | Order failed | error=BINANCE_API_KEY is required. Add it to .env or export it in your shell.
+2026-05-23 16:10:32,183 | INFO | bot.orders | Placing order | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None}
+2026-05-23 16:10:32,184 | INFO | bot.client | API request | method=POST path=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1779532832183, 'recvWindow': 5000, 'signature': '***'}
+2026-05-23 16:10:32,716 | INFO | bot.client | API response | status_code=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-05-23 16:10:32,718 | ERROR | __main__ | Order failed | error=Binance API error -2014: API-key format invalid.
+2026-05-23 16:10:40,893 | INFO | bot.orders | Placing order | request={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000'}
+2026-05-23 16:10:40,893 | INFO | bot.client | API request | method=POST path=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'timestamp': 1779532840893, 'recvWindow': 5000, 'price': '70000', 'timeInForce': 'GTC', 'signature': '***'}
+2026-05-23 16:10:41,483 | INFO | bot.client | API response | status_code=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-05-23 16:10:41,483 | ERROR | __main__ | Order failed | error=Binance API error -2014: API-key format invalid.
+2026-05-23 16:11:27,164 | INFO | bot.orders | Placing order | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None}
+2026-05-23 16:11:27,164 | INFO | bot.client | API request | method=POST path=/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1779532887164, 'recvWindow': 5000, 'signature': '***'}
+2026-05-23 16:11:27,481 | INFO | bot.client | API response | status_code=401 body={"code":-2014,"msg":"API-key format invalid."}
+2026-05-23 16:11:27,482 | ERROR | __main__ | Order failed | error=Binance API error -2014: API-key format invalid.
